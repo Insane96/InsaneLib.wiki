@@ -24,3 +24,4 @@ public class Modules {
   * Features constructor must have `Module, boolean, boolean` as params
   * [loadConfigOptions](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-560cbef87b8495f3fd9446f8e28b11892242b5bb2d94a506517286ded8fd433eR49) and [readConfig](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-560cbef87b8495f3fd9446f8e28b11892242b5bb2d94a506517286ded8fd433eR60) can be overridden to load and read custom configs
   * Add `@Config` (can have min and max values) and `@Label` to normal config options, otherwise override `loadConfigOptions` and `readConfig` 
+  * Change methods called externally to static and use `Feature.isEnabled(Class<? extends Feature>)` to check if a feature is enabled
