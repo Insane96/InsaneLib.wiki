@@ -1,6 +1,6 @@
 * [Modules](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-7683d80a042ca46516bd06a9b89434c17d32b648ce98249928f64291bb2149fd) 
   * `loadConfig()` must be removed
-  * [`init()` must be called in mod's constructor](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-c65f05153ab7628b2d9e1d5747e8e177b1fad56d5090fb3e83b608f0c9a916fe) (and removed from CommonConfig loading)
+  * [`init()` must be called in Config constructor](https://github.com/Insane96/PathToDirt/commit/421eb0aa3d2c5545af3f343d2b6982120fb7ce4a#diff-04952a9fb6097d6871d21c9480c5eeb9e25edfe07f48354d10e6841a3b22a610R26)
   * should have static Modules initialized in `init()`  
 E.g.  
 ```java
