@@ -8,7 +8,7 @@ public class Modules {
     public static Module BaseModule;
 
     public static void init() {
-        BaseModule = Module.Builder.create(ShieldsPlus.RESOURCE_PREFIX + "base", "Shields Plus")
+        BaseModule = Module.Builder.create(Config.builder, ShieldsPlus.RESOURCE_PREFIX + "base", "Shields Plus")
                 .canBeDisabled(false)
                 .enabledByDefault(true)
                 .setDescription("description here")
@@ -18,7 +18,7 @@ public class Modules {
 ```  
 
 * Config
-  * [`ModConfigEvent` can be removed from Config and Module.loadFeatures(modId, classLoader, builder) must be called in CommonConfig's constructor](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-04952a9fb6097d6871d21c9480c5eeb9e25edfe07f48354d10e6841a3b22a610)
+  * [`ModConfigEvent` can be removed from Config and Module.loadFeatures(modId, classLoader) must be called in CommonConfig's constructor](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-04952a9fb6097d6871d21c9480c5eeb9e25edfe07f48354d10e6841a3b22a610)
 * [Modules classes can be removed](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-3529f031bd0217a8603582a68ff11d4593fe6106b82f6e84a82777bbbd525550)
 * [Features must be Attributed with `@LoadFeature` specifying `module`](https://github.com/Insane96/PathToDirt/commit/5532125e06d86850d2e88760e213574e7957d08d#diff-560cbef87b8495f3fd9446f8e28b11892242b5bb2d94a506517286ded8fd433e)
   * Features constructor must have `Module, boolean, boolean` as params
