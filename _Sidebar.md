@@ -7,3 +7,5 @@
 * [[Loot Functions|[1.21.1]-Loot-Functions]]
 * [[Loot Conditions|[1.21.1]-Loot-Conditions]]
 * [[Triggers|[1.21.1]-Triggers]]
+* [[Commands|[1.21.1]-Commands]]
+* [[Events|[1.21.1]-Events]]
