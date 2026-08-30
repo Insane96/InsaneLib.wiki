@@ -1,8 +1,6 @@
 ### [Home](https://github.com/Insane96/InsaneLib/wiki)
 
 ## 1.21.1
-
-### Pack Dev
 * [[Json Configs|[1.21.1]-Json-Configs]]
 * [[Item Components|[1.21.1]-Item-Components]]
 * [[Custom Data Components|[1.21.1]-Custom-Data-Components]]
@@ -15,6 +13,4 @@
 * [[Loot Pool Injections|[1.21.1]-Loot-Pool-Injections]]
 * [[Triggers|[1.21.1]-Triggers]]
 * [[Commands|[1.21.1]-Commands]]
-
-### Mod Dev
-* [[Events|[1.21.1]-Events]]
+* [[NeoForge Events|[1.21.1]-Events]]
